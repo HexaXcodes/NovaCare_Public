@@ -1,0 +1,1 @@
+this is an app to increase awareness about diabetes and hypertension in rural india.

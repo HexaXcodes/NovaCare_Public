@@ -1,0 +1,90 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        // Flat aliases used directly in components (bg-surface, text-cyan, etc.)
+        surface:   '#0F162B',
+        'surface-2': '#131C36',
+        cyan:      '#22D3EE',
+        'cyan-bright': '#00E5FF',
+        blue:      '#2563EB',
+        ink:       '#E6F0FF',
+        'ink-2':   '#A8B7D8',
+        'ink-3':   '#7A89B0',
+        line:      '#1F2A50',
+        'line-2':  '#2C3A6E',
+        hud: {
+          bg:      '#050814',
+          bg2:     '#0A0F1E',
+          surface: '#0F162B',
+          surface2:'#131C36',
+          panel:   '#0F162B',
+          border:  '#22D3EE',
+          cyan:    '#22D3EE',
+          cyanB:   '#00E5FF',
+          blue:    '#2563EB',
+          blueB:   '#4C8BFF',
+          text:    '#E6F0FF',
+          muted:   '#A8B7D8',
+          dim:     '#1F2A50',
+          line:    '#1F2A50',
+          line2:   '#2C3A6E',
+          ink:     '#E6F0FF',
+          ink2:    '#A8B7D8',
+          ink3:    '#7A89B0',
+        },
+        tier: {
+          green: '#10F0A0',
+          gbg:   '#001A0D',
+          amber: '#FCD34D',
+          abg:   '#1A0D00',
+          red:   '#F43F5E',
+          rbg:   '#1A000A',
+        },
+      },
+      fontFamily: {
+        mono: ['"JetBrains Mono"', '"Courier New"', 'monospace'],
+      },
+      boxShadow: {
+        hud:       '0 0 20px rgba(34,211,238,0.12), inset 0 0 20px rgba(34,211,238,0.03)',
+        'hud-lg':  '0 0 40px rgba(34,211,238,0.2)',
+        glow:      '0 0 10px rgba(34,211,238,0.8)',
+        'glow-b':  '0 0 10px rgba(37,99,235,0.8)',
+        'glow-g':  '0 0 10px rgba(16,240,160,0.8)',
+        'glow-r':  '0 0 10px rgba(244,63,94,0.8)',
+        brutal:    '4px 4px 0 0 #2563EB',
+        'brutal-c':'4px 4px 0 0 #22D3EE',
+        'brutal-g':'4px 4px 0 0 #10F0A0',
+        'brutal-r':'4px 4px 0 0 #F43F5E',
+      },
+      animation: {
+        scan:     'scan 4s linear infinite',
+        'pulse-c':'pulse-cyan 2s ease-in-out infinite',
+        blink:    'blink 1.4s infinite',
+        flicker:  'flicker 5s linear infinite',
+      },
+      keyframes: {
+        scan: {
+          '0%':   { transform: 'translateY(-100%)' },
+          '100%': { transform: 'translateY(100vh)' },
+        },
+        'pulse-cyan': {
+          '0%,100%': { boxShadow: '0 0 4px rgba(34,211,238,0.3)' },
+          '50%':     { boxShadow: '0 0 18px rgba(34,211,238,0.9)' },
+        },
+        blink: {
+          '0%,100%': { opacity: 1 },
+          '50%':     { opacity: 0 },
+        },
+        flicker: {
+          '0%,89%,91%,93%,100%': { opacity: 1 },
+          '90%': { opacity: 0.85 },
+          '92%': { opacity: 0.92 },
+        },
+      },
+    },
+  },
+  plugins: [],
+}

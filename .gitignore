@@ -1,0 +1,6 @@
+
+Backend/.env
+AI-Services-MultiLang/.env
+**/.venv/
+**/node_modules/
+
